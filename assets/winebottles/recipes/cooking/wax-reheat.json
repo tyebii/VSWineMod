@@ -1,0 +1,21 @@
+{
+	code: "sealingwax-cold",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 2 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "sealingwax-cold" }
+	},
+	shape: { base: "block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "coldwax", 
+			validStacks: [  { type: "item", code: "sealingwax-cold" } ],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 0.01
+		}
+	],
+	cooksInto: { type: "Item", code: "sealingwax-hot", quantity: 1 }
+}

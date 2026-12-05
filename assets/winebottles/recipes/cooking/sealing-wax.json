@@ -1,0 +1,33 @@
+{
+	code: "sealingwax-hot",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 2 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "sealingwax-cold" }
+	},
+	shape: { base: "block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "resin", 
+			validStacks: [  { type: "item", code: "resin" } ],
+			minQuantity: 2,
+			maxQuantity: 2
+		},
+		{
+			code: "beeswax", 
+			validStacks: [ { type: "item", code: "beeswax" } ],
+			minQuantity: 1,
+			maxQuantity: 1
+		},
+		{
+			code: "dye-optional", 
+			validStacks: [ { type: "item", code: "dye-*" } ],
+			minQuantity: 0,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "sealingwax-hot", quantity: 2 }
+}

@@ -1,0 +1,23 @@
+Cork:
+- strip oak log with hammer and axe into 4x bark
+- boil 1x bark in cooking pot to produce 1x softened bark (1 stack size, max 4 per pot)
+- carve 1x softened bark with knife to produce 2x corks
+
+Bottle:
+- Cook glass in oven to create molten glass
+- Shape molten glass into bottle/jug: 1 for bottle, 2 for jug
+
+- Temp: craft with glass rocks and cork
+	Wide: XCX XGX GGG
+	Tall: CGX XGX XGX
+
+Bottling:
+- Adding liquid adds colored liquid + label
+- Tall bottle can hold 2L of liquid
+- Wide bottle can hold 4L of liquid
+
+Creating dyed wax:
+- boil 1 beeswax, 1 resin, and 1L dye to create 2 dyed wax (creates ruined pot)
+
+Sealing:
+- combine 1 dyed wax with bottle to seal it (.25x rot multipler)

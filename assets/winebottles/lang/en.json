@@ -1,0 +1,15 @@
+{
+
+  "game:tabname-winebottles": "Wine Bottles",
+
+  "winebottles:winebottles-title": "Wine Bottles: Bottles and Jugs",
+
+  "block-winebottle-bottle-*-unsealed": "Wine Bottle",
+  "blockdesc-winebottle-bottle-*-unsealed": "Capacity: 1L",
+  "block-winebottle-bottle-*-sealed": "Wine Bottle (Sealed)",
+  "blockdesc-winebottle-bottle-*-sealed": "Capacity: 1L",
+  "block-winebottle-jug-*-unsealed": "Wine Jug",
+  "blockdesc-winebottle-jug-*-unsealed": "Capacity: 3L",
+  "block-winebottle-jug-*-sealed": "Wine Jug (Sealed)",
+  "blockdesc-winebottle-jug-*-sealed": "Capacity: 3L"
+}

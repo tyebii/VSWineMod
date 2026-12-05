@@ -1,0 +1,90 @@
+{
+	"editor": {
+		"collapsedPaths": "Root/Sides_0/Sides_02/Cube6,Root/cork,Root/Sides_13,Root/lower neck5,Root/cork/upper neck,Root/cap,Root/Sides_10,Root/scale/upper neck,Root/scale/Sides_0/triangle,Root/scale/Sides_0,Root/lower neck,Root/scale/Sides_1,Root/scale/Sides_4,Root/scale/lower neck,Root/scale/cork,Root/cork/cap,Root/scale/cap,Root/Sides_4,Root/upper neck3/lower neck14,Root/cork/lower neck,Root/upper neck3/lower neck13,Root/upper neck3/lower neck12,Root/Sides_7,Root/Sides_0,Root/Sides_1,Root/scale/Bottom,Root/lip,Root/scale/Sides_7,Root/upper neck,Root/upper neck/lower neck6,Root/cork2,Root/upper neck/lower neck8,Root/upper neck/lower neck7,Root/cap/lower neck10,Root/neck6,Root/neck8,Root/cap/lower neck9,Root/upper neck2,Root/cap/lower neck11,Root/scale/lip",
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"dark green 2": [16,16],
+		"dark green big": [24,24],
+		"green": [64,64],
+		"dark green": [16,16],
+		"dark green large": [64,64],
+		"red_texture": [64,64],
+		"stopper": [64,64],
+		"seal": [64,64],
+		"dark green no noise": [64,64],
+		"base": [64,64]
+	},
+	"textures": {
+		"base": "custom/green_clean"
+	},
+	"elements": [
+		{
+			"name": "Bottom",
+			"from": [ 7.2, 0.001, 6.6 ],
+			"to": [ 8.8, 7.201, 9.4 ],
+			"renderPass": 1,
+			"rotationOrigin": [ 0.8, 0.0, 0.2 ],
+			"faces": {
+				"north": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+				"east": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+				"south": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+				"west": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+				"up": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false },
+				"down": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false }
+			},
+			"children": [
+				{
+					"name": "Bottom2",
+					"from": [ 0.0, 0.001, 0.0 ],
+					"to": [ 1.6, 7.201, 2.8 ],
+					"renderPass": 1,
+					"rotationOrigin": [ 0.8, 0.0, 1.4 ],
+					"rotationY": 90.0,
+					"faces": {
+						"north": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+						"east": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+						"south": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+						"west": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+						"up": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false },
+						"down": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false }
+					}
+				},
+				{
+					"name": "Bottom3",
+					"from": [ 0.38, 0.002, -0.15 ],
+					"to": [ 1.22, 7.202, 2.95 ],
+					"renderPass": 1,
+					"rotationOrigin": [ 0.8, 0.0, 1.4 ],
+					"rotationY": 45.0,
+					"faces": {
+						"north": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+						"east": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+						"south": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+						"west": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+						"up": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false },
+						"down": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false }
+					}
+				},
+				{
+					"name": "Bottom4",
+					"from": [ 0.38, 0.003, -0.15 ],
+					"to": [ 1.22, 7.203, 2.95 ],
+					"renderPass": 1,
+					"rotationOrigin": [ 0.8, 0.0, 1.4 ],
+					"rotationY": -45.0,
+					"faces": {
+						"north": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+						"east": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+						"south": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 1.0 ], "autoUv": false },
+						"west": { "texture": "#base", "uv": [ 0.0, 0.0, 14.0, 1.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+						"up": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false },
+						"down": { "texture": "#base", "uv": [ 0.0, 0.0, 8.0, 14.0 ], "autoUv": false }
+					}
+				}
+			]
+		}
+	]}

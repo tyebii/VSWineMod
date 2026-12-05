@@ -1,0 +1,17 @@
+{
+  "Type": "Content",
+  "Name": "Wine Bottles",
+  "Version": "1.0.0",
+  "NetworkVersion": null,
+  "Description": "Adds a wine bottle and jug for storing wines and other liquids.",
+  "Website": "https://mods.vintagestory.at/WineBottles",
+  "ModID": "winebottles",
+  "Authors": [
+    "fbk"
+  ],
+  "Contributors": [],
+  "Side": "Universal",
+  "RequiredOnClient": true,
+  "RequiredOnServer": true,
+  "Dependencies": {}
+}

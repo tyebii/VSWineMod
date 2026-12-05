@@ -1,0 +1,119 @@
+[
+  {
+    "ingredientPattern": "_Q_,QQQ,QQQ",
+    "ingredients": {
+      "Q": {
+        "type": "item",
+        "code": "game:ore-quartz"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "winebottles:winebottle-jug-quartz-unsealed",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_Q_,QQQ,QQQ",
+    "ingredients": {
+      "Q": {
+        "type": "item",
+        "code": "game:rosequartz"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "winebottles:winebottle-jug-pink-unsealed",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_Q_,QQQ,QQQ",
+    "ingredients": {
+      "Q": {
+        "type": "item",
+        "code": "game:clearquartz"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "winebottles:winebottle-jug-quartz-unsealed",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_Q_,QQQ,QQQ",
+    "ingredients": {
+      "Q": {
+        "type": "item",
+        "code": "game:ore-olivine"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "winebottles:winebottle-jug-green-unsealed",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_Q_,QQQ,QQQ",
+    "ingredients": {
+      "Q": {
+        "type": "item",
+        "code": "game:amethyst"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "winebottles:winebottle-jug-violet-unsealed",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_Q_,QQQ,QQQ",
+    "ingredients": {
+      "Q": {
+        "type": "item",
+        "code": "game:smokyquartz"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "winebottles:winebottle-jug-smoky-unsealed",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "SG,_G",
+    "ingredients": {
+      "G": { 
+        "type": "block",
+        "code": "glass-*",
+        "name": "type", 
+        "allowedVariants": ["quartz", "smoky", "pink", "green", "blue", "violet", "red", "yellow", "brown"] },
+      "S": { 
+        "type": "item",
+        "code": "saw-*", 
+        "isTool": true  }
+    },
+    "width": 2,
+    "height": 2,
+    "output": {
+      "type": "block",
+      "code": "winebottles:winebottle-jug-{type}-unsealed",
+      "quantity": 1
+    }
+  }
+]
